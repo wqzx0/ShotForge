@@ -23,22 +23,7 @@ npm run dev
 
 Open the local URL printed by Vite. Choose **Import** or paste a screenshot. Drag the image to reposition it. Use the sidebar to adjust the design, then choose **Export**.
 
-## Development and static hosting
-
-```sh
-npm test
-npm run build
-npm run preview
-```
-
-The build produces `dist/` with relative asset paths. Publish its contents to any static host or a GitHub Pages branch. Use HTTPS or localhost for clipboard access. When the browser blocks clipboard writing, ShotForge downloads a PNG instead.
-
-For browser tests, build first, then run
-
-```sh
-npx playwright install chromium
-npm run test:browser
-```
+Clipboard access requires HTTPS or localhost. If copying is blocked, ShotForge downloads a PNG instead.
 
 ## Keyboard shortcuts
 
